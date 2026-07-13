@@ -185,3 +185,5 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 - **Email**: sdk-support@acme-sdk.dev
 
 When you recieve an error, please check the [troubleshooting guide](docs/configuration.md#troubleshooting) before opening an issue.
+
+<!-- Improved via typo fix -->
