@@ -137,7 +137,7 @@ def main():
             "examples": examples,
             "experiments": experiments_out,
         }
-        out_file.write_text(json.dumps(payload, indent=2, default=str))
+        out_file.write_text(json.dumps(ensure_ascii=False, payload, indent=2, default=str))
         logger.info("  wrote %s (%d bytes)", out_file.name, out_file.stat().st_size)
 
     logger.info("Done. %d files in %s", len(list(EXPORT_DIR.glob('*.json'))), EXPORT_DIR)
